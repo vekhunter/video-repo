@@ -1,0 +1,52 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Video Player</title>
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      font-family: Segoe UI, Tahoma, Arial, sans-serif;
+      background: linear-gradient(135deg, #0f172a, #1e293b);
+      color: #e2e8f0;
+    }
+    .card {
+      width: min(92vw, 960px);
+      background: #0b1220;
+      border: 1px solid #24324a;
+      border-radius: 14px;
+      padding: 18px;
+      box-shadow: 0 20px 50px rgba(0,0,0,.35);
+    }
+    h1 {
+      margin: 0 0 12px;
+      font-size: 1.2rem;
+      font-weight: 600;
+    }
+    p {
+      margin: 0 0 12px;
+      color: #93a4bf;
+      font-size: .95rem;
+    }
+    video {
+      width: 100%;
+      border-radius: 10px;
+      background: #000;
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <h1>Playable Video Page</h1>
+    <p>If playback does not start, click play on the controls.</p>
+    <video controls preload="metadata">
+      <source src="file:///C:/Users/THE%20RAW%20V16/Videos/2026-06-14%2000-01-01.mp4" type="video/mp4">
+      Your browser does not support HTML5 video.
+    </video>
+  </main>
+</body>
+</html>
